@@ -27,4 +27,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0226-invert-binary-tree](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0226-invert-binary-tree/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
