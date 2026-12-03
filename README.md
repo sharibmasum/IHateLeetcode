@@ -43,14 +43,17 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0242-valid-anagram/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Medium/1657-determine-if-two-strings-are-close/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0242-valid-anagram/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Medium/1657-determine-if-two-strings-are-close/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0242-valid-anagram/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Medium/1657-determine-if-two-strings-are-close/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
