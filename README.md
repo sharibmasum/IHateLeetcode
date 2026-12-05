@@ -41,15 +41,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0643-maximum-average-subarray-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0242-valid-anagram](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0242-valid-anagram/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Medium/1657-determine-if-two-strings-are-close/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0242-valid-anagram](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0242-valid-anagram/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Medium/1657-determine-if-two-strings-are-close/) | Medium |
 ## Sorting
