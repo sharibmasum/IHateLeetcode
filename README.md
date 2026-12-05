@@ -30,11 +30,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0643-maximum-average-subarray-i/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -59,4 +61,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Medium/1657-determine-if-two-strings-are-close/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 <!---LeetCode Topics End-->
