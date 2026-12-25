@@ -38,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0151-reverse-words-in-a-string/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0345-reverse-vowels-of-a-string/) | Easy |
@@ -58,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0242-valid-anagram/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0392-is-subsequence/) | Easy |
