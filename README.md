@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0643-maximum-average-subarray-i/) | Easy |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
