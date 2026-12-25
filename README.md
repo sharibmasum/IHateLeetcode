@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0011-container-with-most-water/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0011-container-with-most-water/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0151-reverse-words-in-a-string/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
@@ -99,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0011-container-with-most-water/) | Medium |
 | [0605-can-place-flowers](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0605-can-place-flowers/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
