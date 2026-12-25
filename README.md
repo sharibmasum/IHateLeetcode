@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0283-move-zeroes/) | Easy |
+| [0605-can-place-flowers](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/sharibmasum/IHateLeetcode/tree/main/Python3/Easy/0643-maximum-average-subarray-i/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 ## Two Pointers
@@ -90,4 +91,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0392-is-subsequence](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0392-is-subsequence/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0605-can-place-flowers](https://github.com/sharibmasum/IHateLeetcode/tree/main/C++/Easy/0605-can-place-flowers/) | Easy |
 <!---LeetCode Topics End-->
